@@ -14,6 +14,7 @@ export default function Navbar() {
     ['Experiencia','#experience'],
     ['Proyectos','#projects'],
     ['Skills','#skills'],
+    ['Certificaciones','#certifications'],
     ['Formación','#education'],
   ];
 

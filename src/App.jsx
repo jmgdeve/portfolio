@@ -96,9 +96,9 @@ function App() {
           <h1 className="text-4xl md:text-5xl font-extrabold tracking-tight text-gray-100">
             ¡Hola! Soy Javier Muñoz
           </h1>
-          <h2 className="text-2xl font-semibold mt-2 text-gray-400">Desarrollador Full Stack</h2>
+          <h2 className="text-2xl font-semibold mt-2 text-gray-400">QA Automation Engineer · Full Stack Developer</h2>
           <p className="mt-4 max-w-2xl text-gray-400">
-            Desarrollador full-stack formado en DAW (2023/2025). He construido APIs REST y frontends SPA con stacks diferentes (Laravel/Spring Boot y React/Angular) y he trabajado con queues para automatizar procesos, integración entre apps y Docker para entornos reproducibles. Vengo de la psicología clínica (3 años), lo que me aporta hailidades transversales como comunicación clara y trabajo en equipo. Busco mi primer rol junior en backend, frontend o full-stack.</p>
+            Ingeniero de Calidad (QA) con sólida base técnica en DAW y amplia capacidad analítica. Especializado en asegurar la robustez del software mediante la automatización de pruebas con Playwright y TypeScript, combinando una visión integral del desarrollo Full-Stack con un enfoque profundo en la experiencia del usuario.</p>
           <button
             type="button"
             onClick={() => setContactOpen(true)}
@@ -124,27 +124,38 @@ function App() {
             </svg>
             Experiencia laboral
           </h2>
-          <article className="rounded-2xl border border-white/10 bg-white/5 backdrop-blur-sm shadow-xl transition hover:-translate-y-1 hover:shadow-2xl p-6 max-w-3xl mx-auto">
-            <ul className="mt-4 list-disc list-inside space-y-2 text-left text-sm marker:text-emerald-400 text-gray-200">
-              <li>
-                <span className="font-semibold">Prácticas en Getecom (Enero 2025 - Marzo 2025):</span>
-                <ul className="mt-3 space-y-2 text-sm text-gray-300">
-                  <li>• Implementación de endpoints REST y lógica de negocio en Laravel; interfaces en React.</li>
-                  <li>• Automatización y sincronización entre aplicaciones con queues.</li>
-                  <li>• Entornos reproducibles con Docker y flujo colaborativo con Git.</li>
-                </ul>
+          <div className="grid gap-6 md:grid-cols-1 max-w-3xl mx-auto">
+            {/* PROEDUCA */}
+            <article className="rounded-2xl border border-white/10 bg-white/5 backdrop-blur-sm shadow-xl transition hover:-translate-y-1 hover:shadow-2xl p-6">
+              <div className="flex items-center gap-3 mb-4">
+                <span className="inline-flex items-center rounded-full bg-emerald-500/20 px-3 py-1 text-xs font-medium text-emerald-400">Actual</span>
+                <span className="text-xs text-gray-500">2025 - Actualidad</span>
+              </div>
+              <h3 className="text-lg font-semibold text-gray-100">PROEDUCA · QA Tester</h3>
+              <ul className="mt-4 space-y-2 text-sm text-gray-300">
+                <li>• <strong>Estrategia de Testing:</strong> Diseño y ejecución de Smoke Tests, pruebas de regresión y validación de APIs REST.</li>
+                <li>• <strong>Calidad de Software:</strong> Colaboración en el ciclo de vida del desarrollo para la detección temprana de bugs (Shift-Left Testing) y ejecución de pruebas unitarias.</li>
+                <li>• <strong>Formación Especializada:</strong> Participante en el programa Qualentum enfocado en metodologías avanzadas de QA automation y backend.</li>
+                <li>• <strong>Stack tecnológico:</strong> Jira, Azure DevOps, Postman, Swagger, Playwright, TypeScript, Metodología Agile.</li>
+              </ul>
+            </article>
 
-              </li>
-              <li>
-                <span className="font-semibold">Psicólogo-neuropsicólogo autónomo (2022 - Actualidad):</span>
-                <ul className="mt-3 space-y-2 text-sm text-gray-300">
-                  <li>• Comunicación con cliente, toma de requisitos y documentación clara.</li>
-                  <li>• Gestión del tiempo y trabajo multidisciplinar (habilidades transferibles).</li>
-
-                </ul>
-              </li>
-            </ul>
-          </article>
+            {/* GETECOM */}
+            <article className="rounded-2xl border border-white/10 bg-white/5 backdrop-blur-sm shadow-xl transition hover:-translate-y-1 hover:shadow-2xl p-6">
+              <div className="flex items-center gap-3 mb-4">
+                <span className="inline-flex items-center rounded-full bg-gray-500/20 px-3 py-1 text-xs font-medium text-gray-400">Prácticas</span>
+                <span className="text-xs text-gray-500">2025</span>
+              </div>
+              <h3 className="text-lg font-semibold text-gray-100">GETECOM · Full Stack Developer</h3>
+              <ul className="mt-4 space-y-2 text-sm text-gray-300">
+                <li>• Desarrollo y mantenimiento de servicios en Spring Boot (APIs REST, autenticación por Tokens JWT).</li>
+                <li>• Automatización de procesos con Laravel (PHP) Queues, RabbitMQ y Redis (trabajo asíncrono, reintentos, scheduling).</li>
+                <li>• Implementación de interfaces y componentes en React.</li>
+                <li>• Diseño de modelos y consultas en MySQL y JPA (Spring Boot); despliegues con Docker.</li>
+                <li>• Trabajo colaborativo con Git y metodología ágil; enfoque en código limpio y escalable.</li>
+              </ul>
+            </article>
+          </div>
         </section>
 
         {/* PORTFOLIO */}
@@ -157,35 +168,42 @@ function App() {
             Portfolio de Proyectos
           </h2>
           <div className="mt-10 grid grid-cols-1 gap-6 md:grid-cols-2">
+            {/* QA Automation - Sylius */}
             <article className="rounded-2xl border border-white/10 bg-white/5 backdrop-blur-sm shadow-xl transition hover:-translate-y-1 hover:shadow-2xl p-6">
               <div className="p-6">
-                <h3 className="text-lg font-semibold text-gray-100">CourseShop</h3>
-                <p className="mt-2 text-sm text-gray-400">E-commerce de cursos online.</p>
-                <div className="mt-4 text-xs text-gray-500">Stack: React · Laravel · MySQL</div>
+                <div className="flex items-center gap-2 mb-2">
+                  <span className="inline-flex items-center rounded-full bg-emerald-500/20 px-2 py-0.5 text-xs font-medium text-emerald-400">QA</span>
+                </div>
+                <h3 className="text-lg font-semibold text-gray-100">QA Automation · Sylius E-commerce</h3>
+                <p className="mt-2 text-sm text-gray-400">Framework de QA automation para e-commerce con principios SOLID.</p>
+                <div className="mt-4 text-xs text-gray-500">Stack: TypeScript · Playwright · GitHub Actions · Docker</div>
                 <ul className="mt-3 space-y-1 text-sm text-gray-300">
-                  <li>• Auth por token con roles y middleware; control de permisos y rutas.</li>
-                  <li>• Validación de datos y API REST con controladores/Eloquent; manejo de errores.</li>
-                  <li>• Integración con React (Context) para estado global; Vite para build/Dev.</li>
+                  <li>• Tests críticos de negocio: precios, stock, seguridad y autorización API.</li>
+                  <li>• CI/CD con Docker Compose, health checks y reportes automatizados.</li>
+                  <li>• Framework de QA automation con principios SOLID.</li>
                 </ul>
                 <div className="mt-4 flex gap-3">
-                  <a href="https://github.com/jmgdeve/CourseShop" target="_blank" className="text-emerald-400 hover:text-emerald-300 text-sm underline">Código</a>
-
+                  <a href="https://github.com/jmgdeve/Syliu_Qaautomation" target="_blank" className="text-emerald-400 hover:text-emerald-300 text-sm underline">Código</a>
                 </div>
               </div>
             </article>
+
+            {/* IA (RAG) */}
             <article className="rounded-2xl border border-white/10 bg-white/5 backdrop-blur-sm shadow-xl transition hover:-translate-y-1 hover:shadow-2xl p-6">
               <div className="p-6">
-                <h3 className="text-lg font-semibold text-gray-100">Library</h3>
-                <p className="mt-2 text-sm text-gray-400">Gestión de biblioteca digital.</p>
-                <div className="mt-4 text-xs text-gray-500">Stack: Angular · Spring Boot · MySQL</div>
+                <div className="flex items-center gap-2 mb-2">
+                  <span className="inline-flex items-center rounded-full bg-purple-500/20 px-2 py-0.5 text-xs font-medium text-purple-400">IA</span>
+                </div>
+                <h3 className="text-lg font-semibold text-gray-100">IA (RAG) · Manual de Psicología</h3>
+                <p className="mt-2 text-sm text-gray-400">RAG alimentado con manual de psicología para consultas inteligentes.</p>
+                <div className="mt-4 text-xs text-gray-500">Stack: React · Python · Postgres · Docker Compose · Ollama</div>
                 <ul className="mt-3 space-y-1 text-sm text-gray-300">
-                  <li>•	Monorepo front/back: Angular + Spring Boot; orquestación con docker-compose.</li>
-                  <li>• API REST con JPA/Hibernate y validaciones; seguridad por token; interceptores/guards en Angular.</li>
-                  <li>•	CRUD de libros/usuarios/anotaciones; relaciones y consultas en MySQL.</li>
+                  <li>• Ingesta de datos con chunking por página y generación de embeddings (con validaciones).</li>
+                  <li>• Búsqueda por similitud coseno, priorizando chunks por página.</li>
+                  <li>• QA con respuesta con citas y métricas.</li>
                 </ul>
                 <div className="mt-4 flex gap-3">
-                  <a href="https://github.com/jmgdeve/Library" target="_blank" className="text-emerald-400 hover:text-emerald-300 text-sm underline">Código</a>
-
+                  <a href="https://github.com/jmgdeve/LLM_analisis_funcional" target="_blank" className="text-emerald-400 hover:text-emerald-300 text-sm underline">Código</a>
                 </div>
               </div>
             </article>
@@ -202,23 +220,113 @@ function App() {
             </svg>
             Skills
           </h2>
-          <ul className="flex flex-wrap justify-center gap-3">
+          <div className="space-y-6">
+            {/* QA & Testing */}
+            <div>
+              <h3 className="text-sm font-medium text-emerald-400 mb-3 text-center">QA & Testing</h3>
+              <ul className="flex flex-wrap justify-center gap-3">
+                <Skill name="Playwright" details={["Automatización E2E", "API Testing", "Assertions", "Fixtures"]} className="bg-emerald-500/10 border border-emerald-500/30 text-gray-100 hover:bg-emerald-500/20 hover:text-emerald-300" />
+                <Skill name="Postman" details={["API Testing", "Collections", "Environments", "Assertions"]} className="bg-emerald-500/10 border border-emerald-500/30 text-gray-100 hover:bg-emerald-500/20 hover:text-emerald-300" />
+                <Skill name="Swagger" details={["API Documentation", "OpenAPI", "Testing"]} className="bg-emerald-500/10 border border-emerald-500/30 text-gray-100 hover:bg-emerald-500/20 hover:text-emerald-300" />
+              </ul>
+            </div>
 
+            {/* Lenguajes */}
+            <div>
+              <h3 className="text-sm font-medium text-gray-400 mb-3 text-center">Lenguajes</h3>
+              <ul className="flex flex-wrap justify-center gap-3">
+                <Skill name="JavaScript" details={["ES6+", "Funciones flecha", "Promesas", "Fetch API"]} className="bg-white/10 border border-white/10 text-gray-100 hover:bg-emerald-500/20 hover:text-emerald-300" />
+                <Skill name="TypeScript" details={["Tipos", "Interfaces", "Genéricos", "Integración con React"]} className="bg-white/10 border border-white/10 text-gray-100 hover:bg-emerald-500/20 hover:text-emerald-300" />
+                <Skill name="SQL" details={["Consultas", "Joins", "Índices", "Optimización"]} className="bg-white/10 border border-white/10 text-gray-100 hover:bg-emerald-500/20 hover:text-emerald-300" />
+                <Skill name="HTML" details={["Semántica", "Accesibilidad", "SEO básico"]} className="bg-white/10 border border-white/10 text-gray-100 hover:bg-emerald-500/20 hover:text-emerald-300" />
+                <Skill name="CSS" details={["Flexbox", "Grid", "Responsive", "Tailwind CSS"]} className="bg-white/10 border border-white/10 text-gray-100 hover:bg-emerald-500/20 hover:text-emerald-300" />
+              </ul>
+            </div>
 
-            <Skill name="React" details={["Componentes funcionales", "Hooks", "Context API", "React Router"]} className="bg-white/10 border border-white/10 text-gray-100 hover:bg-emerald-500/20 hover:text-emerald-300" />
-            <Skill name="Laravel" details={["Eloquent ORM", "Rutas y controladores", "Autenticación", "APIs REST"]} className="bg-white/10 border border-white/10 text-gray-100 hover:bg-emerald-500/20 hover:text-emerald-300" />
-            <Skill name="Spring Boot" details={["REST APIs", "JPA/Hibernate", "Spring Security", "Testing"]} className="bg-white/10 border border-white/10 text-gray-100 hover:bg-emerald-500/20 hover:text-emerald-300" />
-            <Skill name="Angular" details={["Componentes", "Servicios", "RxJS", "Routing"]} className="bg-white/10 border border-white/10 text-gray-100 hover:bg-emerald-500/20 hover:text-emerald-300" />
-            <Skill name="Docker" details={["Docker Compose", "Imágenes personalizadas", "Despliegue local"]} className="bg-white/10 border border-white/10 text-gray-100 hover:bg-emerald-500/20 hover:text-emerald-300" />
-            <Skill name="MySQL" details={["Modelado de datos", "Consultas SQL", "Índices", "Relaciones"]} className="bg-white/10 border border-white/10 text-gray-100 hover:bg-emerald-500/20 hover:text-emerald-300" />
-            <Skill name="Git" details={["Branching", "GitLab", "GitHub", "Merge/Rebase", "Pull Requests"]} className="bg-white/10 border border-white/10 text-gray-100 hover:bg-emerald-500/20 hover:text-emerald-300" />
-            <Skill name="HTML" details={["Semántica", "Accesibilidad", "SEO básico"]} className="bg-white/10 border border-white/10 text-gray-100 hover:bg-emerald-500/20 hover:text-emerald-300" />
-            <Skill name="CSS" details={["Flexbox", "Grid", "Responsive", "Tailwind CSS"]} className="bg-white/10 border border-white/10 text-gray-100 hover:bg-emerald-500/20 hover:text-emerald-300" />
-            <Skill name="JavaScript" details={["ES6+", "Funciones flecha", "Promesas", "Fetch API"]} className="bg-white/10 border border-white/10 text-gray-100 hover:bg-emerald-500/20 hover:text-emerald-300" />
-            <Skill name="TypeScript" details={["Tipos", "Interfaces", "Genéricos", "Integración con React"]} className="bg-white/10 border border-white/10 text-gray-100 hover:bg-emerald-500/20 hover:text-emerald-300" />
+            {/* Backend */}
+            <div>
+              <h3 className="text-sm font-medium text-gray-400 mb-3 text-center">Back-end</h3>
+              <ul className="flex flex-wrap justify-center gap-3">
+                <Skill name="Laravel" details={["Eloquent ORM", "APIs REST", "Queues/Jobs", "Autenticación"]} className="bg-white/10 border border-white/10 text-gray-100 hover:bg-emerald-500/20 hover:text-emerald-300" />
+                <Skill name="Spring Boot" details={["REST APIs", "JPA/Hibernate", "Spring Security", "Testing"]} className="bg-white/10 border border-white/10 text-gray-100 hover:bg-emerald-500/20 hover:text-emerald-300" />
+              </ul>
+            </div>
 
+            {/* Frontend */}
+            <div>
+              <h3 className="text-sm font-medium text-gray-400 mb-3 text-center">Front-end</h3>
+              <ul className="flex flex-wrap justify-center gap-3">
+                <Skill name="React" details={["Componentes funcionales", "Hooks", "Context API", "React Router"]} className="bg-white/10 border border-white/10 text-gray-100 hover:bg-emerald-500/20 hover:text-emerald-300" />
+                <Skill name="Angular" details={["Componentes", "Servicios", "RxJS", "Routing"]} className="bg-white/10 border border-white/10 text-gray-100 hover:bg-emerald-500/20 hover:text-emerald-300" />
+                <Skill name="Vite" details={["Build tool", "HMR", "Optimización"]} className="bg-white/10 border border-white/10 text-gray-100 hover:bg-emerald-500/20 hover:text-emerald-300" />
+              </ul>
+            </div>
 
-          </ul>
+            {/* Bases de datos */}
+            <div>
+              <h3 className="text-sm font-medium text-gray-400 mb-3 text-center">Bases de datos</h3>
+              <ul className="flex flex-wrap justify-center gap-3">
+                <Skill name="PostgreSQL" details={["Modelado de datos", "Consultas SQL", "Embeddings", "pgvector"]} className="bg-white/10 border border-white/10 text-gray-100 hover:bg-emerald-500/20 hover:text-emerald-300" />
+                <Skill name="MySQL" details={["Modelado de datos", "Consultas SQL", "Índices", "Relaciones"]} className="bg-white/10 border border-white/10 text-gray-100 hover:bg-emerald-500/20 hover:text-emerald-300" />
+              </ul>
+            </div>
+
+            {/* IA / RAG */}
+            <div>
+              <h3 className="text-sm font-medium text-gray-400 mb-3 text-center">IA / RAG</h3>
+              <ul className="flex flex-wrap justify-center gap-3">
+                <Skill name="Embeddings" details={["e5-multilingual", "Vectorización", "Similitud coseno"]} className="bg-purple-500/10 border border-purple-500/30 text-gray-100 hover:bg-purple-500/20 hover:text-purple-300" />
+                <Skill name="Ollama" details={["Qwen2-7B-Instruct", "LLM local", "Inferencia"]} className="bg-purple-500/10 border border-purple-500/30 text-gray-100 hover:bg-purple-500/20 hover:text-purple-300" />
+                <Skill name="RAG" details={["Retrieval Augmented Generation", "Chunking", "SSE"]} className="bg-purple-500/10 border border-purple-500/30 text-gray-100 hover:bg-purple-500/20 hover:text-purple-300" />
+              </ul>
+            </div>
+
+            {/* Mensajería / Colas */}
+            <div>
+              <h3 className="text-sm font-medium text-gray-400 mb-3 text-center">Mensajería / Colas</h3>
+              <ul className="flex flex-wrap justify-center gap-3">
+                <Skill name="RabbitMQ" details={["Message broker", "Queues", "Exchanges"]} className="bg-white/10 border border-white/10 text-gray-100 hover:bg-emerald-500/20 hover:text-emerald-300" />
+                <Skill name="Redis" details={["Cache", "Queues", "Pub/Sub"]} className="bg-white/10 border border-white/10 text-gray-100 hover:bg-emerald-500/20 hover:text-emerald-300" />
+                <Skill name="Laravel Queues" details={["Jobs", "Workers", "Scheduling", "Reintentos"]} className="bg-white/10 border border-white/10 text-gray-100 hover:bg-emerald-500/20 hover:text-emerald-300" />
+              </ul>
+            </div>
+
+            {/* DevOps / Herramientas */}
+            <div>
+              <h3 className="text-sm font-medium text-gray-400 mb-3 text-center">DevOps / Herramientas</h3>
+              <ul className="flex flex-wrap justify-center gap-3">
+                <Skill name="Docker" details={["Docker Compose", "Imágenes personalizadas", "Despliegue local"]} className="bg-white/10 border border-white/10 text-gray-100 hover:bg-emerald-500/20 hover:text-emerald-300" />
+                <Skill name="Git" details={["Branching", "GitLab", "GitHub", "Pull Requests"]} className="bg-white/10 border border-white/10 text-gray-100 hover:bg-emerald-500/20 hover:text-emerald-300" />
+                <Skill name="Azure DevOps" details={["Pipelines", "Boards", "Repos"]} className="bg-white/10 border border-white/10 text-gray-100 hover:bg-emerald-500/20 hover:text-emerald-300" />
+                <Skill name="Jira" details={["Gestión de proyectos", "Sprints", "Backlog"]} className="bg-white/10 border border-white/10 text-gray-100 hover:bg-emerald-500/20 hover:text-emerald-300" />
+              </ul>
+            </div>
+          </div>
+        </section>
+
+        {/* CERTIFICACIONES */}
+        <section id="certifications" className="py-16 md:py-24 scroll-mt-24">
+          <h2 className="text-3xl font-bold mb-10 text-gray-100 text-center tracking-tight flex items-center justify-center gap-2">
+            <svg xmlns="http://www.w3.org/2000/svg" className="size-6 text-emerald-400" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+              <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z" />
+            </svg>
+            Certificaciones
+          </h2>
+          <div className="max-w-3xl mx-auto">
+            <article className="rounded-2xl border border-white/10 bg-white/5 backdrop-blur-sm shadow-xl transition hover:-translate-y-1 hover:shadow-2xl p-6">
+              <div className="flex items-center gap-4">
+                <div className="flex-shrink-0 size-12 rounded-full bg-emerald-500/20 flex items-center justify-center">
+                  <svg xmlns="http://www.w3.org/2000/svg" className="size-6 text-emerald-400" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                    <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M9 12l2 2 4-4M7.835 4.697a3.42 3.42 0 001.946-.806 3.42 3.42 0 014.438 0 3.42 3.42 0 001.946.806 3.42 3.42 0 013.138 3.138 3.42 3.42 0 00.806 1.946 3.42 3.42 0 010 4.438 3.42 3.42 0 00-.806 1.946 3.42 3.42 0 01-3.138 3.138 3.42 3.42 0 00-1.946.806 3.42 3.42 0 01-4.438 0 3.42 3.42 0 00-1.946-.806 3.42 3.42 0 01-3.138-3.138 3.42 3.42 0 00-.806-1.946 3.42 3.42 0 010-4.438 3.42 3.42 0 00.806-1.946 3.42 3.42 0 013.138-3.138z" />
+                  </svg>
+                </div>
+                <div>
+                  <h3 className="text-lg font-semibold text-gray-100">The Complete ServiceNow System Administrator Course</h3>
+                  <p className="text-sm text-gray-400">Curso de administrador de sistemas de ServiceNow</p>
+                </div>
+              </div>
+            </article>
+          </div>
         </section>
 
         {/* FORMACIÓN */}
